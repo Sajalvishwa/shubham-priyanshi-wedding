@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubham & Priyanshi | Hamari Shaadi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/welcome.css">
+  <link rel="stylesheet" href="assets/css/haldi.css">
+  <link rel="stylesheet" href="assets/css/faldan.css">
+  <link rel="stylesheet" href="assets/css/wedding.css">
+  <link rel="stylesheet" href="assets/css/thanks.css">
+  <link rel="stylesheet" href="assets/css/music.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="logo">S & P</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#chapter-1">Story</a></li>
+      <li><a href="#matapujan">Matapujan</a></li>
+      <li><a href="#haldi">Haldi</a></li>
+      <li><a href="#faldan">Faldan</a></li>
+      <li><a href="#wedding">Wedding</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-sub">Hamari shaadi ki yaadein</p>
+      <h1 id="coupleNames"></h1>
+      <p id="tagline"></p>
+    </div>
+  </header>
+
+  <!-- Story chapters render.js se aayenge -->
+  <div id="storyTimeline"></div>
+
+  <!-- Welcome page -->
+  <section class="welcome" id="welcome">
+    <div class="welcome-frame">
+      <p class="welcome-om">॥ श्री गणेशाय नमः ॥</p>
+      <h2 class="welcome-title">Welcome to our Wedding</h2>
+      <p class="welcome-sub">Aapka hardik swagat hai</p>
+      <div class="welcome-divider"><span></span><i>❀</i><span></span></div>
+      <p class="welcome-text">
+        Hum dono ke parivaar ki taraf se aapka dil se swagat hai.
+        Aap sab ke aashirwad aur pyaar se hamara yeh pal aur bhi khaas banega.
+      </p>
+      <p class="welcome-names" id="welcomeNames"></p>
+    </div>
+  </section>
+
+  <!-- Matapujan page 1: sirf date -->
+  <section class="matapujan-date" id="matapujan">
+    <div class="mp-date-wrap">
+      <p class="mp-date" id="mpDate"></p>
+      <p class="mp-bracket">(Matapujan)</p>
+    </div>
+  </section>
+
+  <!-- Matapujan page 2: photos -->
+  <section class="matapujan-photos" id="matapujan-photos">
+    <h2 class="section-title">Matapujan ki yaadein</h2>
+    <div class="gallery-grid" id="matapujanPhotos"></div>
+  </section>
+
+  <!-- Haldi page 1: sirf date (light yellow) -->
+  <section class="haldi-date" id="haldi">
+    <div class="mp-date-wrap">
+      <p class="mp-date" id="haldiDate"></p>
+      <p class="mp-bracket">(Haldi)</p>
+    </div>
+  </section>
+
+  <!-- Haldi page 2: photos (light yellow) -->
+  <section class="haldi-photos" id="haldi-photos">
+    <h2 class="section-title">Haldi ki yaadein</h2>
+    <div class="gallery-grid" id="haldiPhotos"></div>
+  </section>
+
+  <!-- Faldan page 1: sirf date (light pink) -->
+  <section class="faldan-date" id="faldan">
+    <div class="mp-date-wrap">
+      <p class="mp-date" id="faldanDate"></p>
+      <p class="mp-bracket">(Faldan)</p>
+    </div>
+  </section>
+
+  <!-- Faldan page 2: photos (light pink) -->
+  <section class="faldan-photos" id="faldan-photos">
+    <h2 class="section-title">Faldan ki yaadein</h2>
+    <div class="gallery-grid" id="faldanPhotos"></div>
+  </section>
+
+  <!-- Wedding page 1: sirf date (dark golden, arch design) -->
+  <section class="wedding-date-section" id="wedding">
+    <div class="wd-wrap">
+      <p class="wd-label">Shubh Vivah</p>
+      <p class="wd-date" id="weddingDate"></p>
+      <p class="wd-bracket">(Wedding)</p>
+    </div>
+  </section>
+
+  <!-- Wedding page 2: arch frame photos -->
+  <section class="wedding-photos-section" id="wedding-photos">
+    <h2 class="section-title">Wedding ki yaadein</h2>
+    <div class="wedding-list" id="weddingPhotos"></div>
+  </section>
+
+  <!-- Last: hero photo ke upar golden Dhanyavaad -->
+  <section class="thanks-hero" id="thanks">
+    <div class="thanks-content">
+      <p class="thanks-sub">Aapke aashirwad ke liye</p>
+      <h2 class="thanks-title">Dhanyavaad</h2>
+      <p class="thanks-text">Aap sab ke aashirwad aur pyaar ke liye hum dil se shukar guzaar hain.</p>
+      <p class="thanks-names" id="thanksNames"></p>
+    </div>
+  </section>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/render.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/music.js"></script>
+</body>
+</html>

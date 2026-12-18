@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Mehndi",
+    "date": "[Date]",
+    "time": "[Time]",
+    "venue": "[Venue]",
+    "folder": "assets/images/events/mehndi",
+    "photoCount": 0
+  },
+  {
+    "name": "Wedding",
+    "date": "24 November 2026",
+    "time": "11:00 AM",
+    "venue": "Sunrise Marriage Garden, Bhopal",
+    "folder": "assets/images/events/wedding",
+    "photoCount": 0
+  },
+  {
+    "name": "Reception",
+    "date": "[Date]",
+    "time": "[Time]",
+    "venue": "[Venue]",
+    "folder": "assets/images/events/reception",
+    "photoCount": 0
+  }
+]

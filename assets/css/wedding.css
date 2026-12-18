@@ -1,0 +1,132 @@
+/* ===== Wedding page 1: dark maroon + gold design, sirf date ===== */
+.wedding-date-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1.5rem;
+  background-color: #4a1119;
+  background-image:
+    radial-gradient(circle at 25% 20%, rgba(201, 162, 39, 0.18) 0, transparent 40%),
+    radial-gradient(circle at 75% 80%, rgba(201, 162, 39, 0.14) 0, transparent 45%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23c9a227' stroke-opacity='0.14' stroke-width='1'%3E%3Ccircle cx='60' cy='60' r='44'/%3E%3Ccircle cx='60' cy='60' r='30'/%3E%3Cpath d='M60 16 L104 60 L60 104 L16 60 Z'/%3E%3Cpath d='M60 0 L60 120 M0 60 L120 60'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: auto, auto, 120px 120px;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Corner ornaments: gold ke chhote L-shape frames */
+.wedding-date-section::before,
+.wedding-date-section::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border: 2px solid var(--gold);
+  opacity: 0.55;
+  pointer-events: none;
+}
+.wedding-date-section::before {
+  top: 20px;
+  left: 20px;
+  border-right: none;
+  border-bottom: none;
+}
+.wedding-date-section::after {
+  bottom: 20px;
+  right: 20px;
+  border-left: none;
+  border-top: none;
+}
+
+.wd-wrap {
+  position: relative;
+  padding: 4rem 2rem;
+  border: 2px solid var(--gold);
+  outline: 1px solid var(--gold);
+  outline-offset: 10px;
+  background: rgba(74, 17, 25, 0.55);
+  max-width: 800px;
+  width: 100%;
+}
+
+.wd-label {
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  color: var(--gold);
+  margin-bottom: 1.2rem;
+}
+
+.wd-date {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(3rem, 12vw, 7rem);
+  font-weight: 700;
+  color: #f3d77a;
+  line-height: 1.1;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+.wd-bracket {
+  margin-top: 1.2rem;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+/* ===== Wedding page 2: zig-zag photos ===== */
+.wedding-photos-section {
+  padding: 6rem 1.5rem;
+  background-color: #2c0b12;
+  background-image:
+    radial-gradient(circle at 10% 10%, rgba(201, 162, 39, 0.1) 0, transparent 40%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cpath d='M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z' fill='none' stroke='%23c9a227' stroke-opacity='0.12' stroke-width='1'/%3E%3C/svg%3E");
+  background-size: auto, 100px 100px;
+  text-align: center;
+}
+
+.wedding-photos-section .section-title {
+  color: #f3d77a;
+  margin-bottom: 4rem;
+}
+
+.wedding-list {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+/* Photo original shape mein, crop nahi hogi */
+.wedding-item {
+  width: 78%;
+  margin: 0;
+  padding: 12px;
+  background: #fff8ec;
+  border: 1px solid var(--gold);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+.wedding-item:nth-child(odd) { align-self: flex-start; }
+.wedding-item:nth-child(even) { align-self: flex-end; }
+
+.wedding-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .wd-wrap { padding: 3rem 1.25rem; }
+  .wedding-date-section::before,
+  .wedding-date-section::after { width: 80px; height: 80px; }
+  .wedding-list { gap: 3rem; }
+  .wedding-item {
+    width: 100%;
+    padding: 8px;
+    align-self: stretch;
+  }
+}
